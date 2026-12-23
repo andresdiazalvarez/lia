@@ -1,0 +1,7 @@
+.env*
+*.zip
+*.log
+node_modules/
+compacta.png
+test.png
+test.cjs

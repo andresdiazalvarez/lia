@@ -1,0 +1,30 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lía · Asistente de lectura</title><link rel="stylesheet" href="style.css">
+<header><strong><i class="logo">ı❙ı</i> Lía</strong><span>Asistente de lectura</span><button id="library">Mis lecturas</button><button id="store">Guardar como…</button><button id="paste">Pegar texto</button><button class="hot" id="upload">＋ Cargar archivo</button><input id="file" type="file" hidden accept=".txt,.md,.mp3,.wav,.m4a,.mp4,.webm,.mpeg,.mpga"></header>
+<main><section>
+<div class="cover"><small id="tag">LECTURA DE EJEMPLO</small><h1 id="title">El arte de escuchar</h1><div id="info"></div></div>
+<div id="record" hidden><audio controls></audio><button id="convert">Transcribir con IA</button></div>
+<form id="search"><input id="term" placeholder="Buscar palabra, frase o fecha…" aria-label="Buscar punto de lectura" required><button id="next" type="button" title="Siguiente coincidencia">↓</button><button>Leer desde aquí</button></form>
+<div id="notice" role="status"></div>
+<article id="paper"></article>
+<footer><button id="edit">Editar texto</button><button id="save">Guardar TXT</button><button id="explain">✧ Explicar selección</button></footer>
+</section>
+<aside><div class="top"><i>✦</i><div><b>Pregunta a Lía</b><div id="context">Sobre este documento</div></div><button id="clear" title="Borrar conversación">↻</button></div>
+<div id="chat" aria-live="polite"></div>
+<div id="focus" hidden></div>
+<div id="talk"><button id="mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v4"/></svg><span id="label">Hablar con Lía</span></button><div id="heard" role="status">Pulsa y di «Lee desde el 15 de mayo»</div></div><form id="question"><textarea id="query" rows="1" placeholder="O escribe tu pregunta…" aria-label="Pregunta" required></textarea><button class="hot" aria-label="Enviar">↑</button></form>
+<div id="privacy">El navegador puede procesar tu voz en línea. Las consultas envían el texto a OpenAI y pueden generar costes.</div>
+</aside></main>
+<div class="player"><button id="prev" title="Párrafo anterior">❮</button><button id="play" aria-label="Reproducir">▶</button><button id="after" title="Párrafo siguiente">❯</button><div class="progress"><div id="position"></div><input id="range" type="range" min="0" value="0" aria-label="Posición de lectura"></div><select id="voice" aria-label="Voz"></select><select id="speed" aria-label="Velocidad"><option>0.75×</option><option selected>1×</option><option>1.25×</option><option>1.5×</option><option>2×</option></select></div>
+<dialog id="modal"><form id="entry"><h2>Texto de lectura</h2><input id="name" placeholder="Título" maxlength="120"><textarea id="content" required placeholder="Escribe o pega el texto aquí…" rows="12"></textarea><button type="button" id="cancel">Cancelar</button> <button class="hot">Abrir en el lector</button></form></dialog>
+<dialog id="shelf"><button class="close" aria-label="Cerrar">×</button><h2>Mis lecturas</h2><input id="filterBooks" type="search" aria-label="Buscar por nombre o fecha" placeholder="Buscar por nombre o fecha (DD/MM/AAAA)"><div id="books"></div><div class="hint">Guardadas en este navegador. Si borras sus datos, perderás las lecturas.</div></dialog>
+<dialog id="naming"><form id="saveForm"><h2>Guardar en Mis lecturas</h2><label>Nombre<input id="bookName" maxlength="120" required></label><div class="hint">Se guardarán el texto, el audio original si lo hay y el punto de lectura en este navegador.</div><button type="button" class="close">Cancelar</button><button class="hot">Guardar</button></form></dialog>
+<dialog id="cost" aria-labelledby="costTitle">
+<form method="dialog">
+<h2 id="costTitle">Confirmar operación de pago</h2>
+<b id="operation"></b><p id="estimate"></p>
+<div id="basis"></div>
+<div class="hint">Importe orientativo, sin impuestos. El coste real puede variar. Cambio de referencia del 22/12/2026, 1 € = 1,069 USD.</div>
+<div class="choices"><button value="cancel" autofocus>Cancelar</button><button class="hot" value="allow">Aceptar este pago</button></div>
+</form></dialog>
+<script src="app.js"></script></html>
+
